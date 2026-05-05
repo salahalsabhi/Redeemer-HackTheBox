@@ -107,17 +107,7 @@ GET flag
 
 ````
 
----
 
-# GitHub Push Commands
-```bash
-git init
-git add .
-git commit -m "Added HTB Redeemer writeup"
-git branch -M main
-git remote add origin https://github.com/yourusername/htb-starting-point-writeups.git
-git push -u origin main
-````
  https://labs.hackthebox.com/achievement/ma
 chine/3398529/472
  #HackTheBox #HTB #CyberSecurity #EthicalHacking #InfoSec #PenTesting
